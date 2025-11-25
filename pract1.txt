@@ -1,0 +1,2 @@
+This is my first practical file on git 
+i have successfully push the code in github
